@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Task19MVC.props" />
+</Project>
